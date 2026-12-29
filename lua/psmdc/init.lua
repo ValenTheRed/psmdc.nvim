@@ -396,7 +396,7 @@ local function set_groups(c)
 		-- Line number for when the 'relativenumber' option is set, below the cursor line.
 		LineNrBelow = {},
 		-- Like LineNr when 'cursorline' is set and 'cursorlineopt' contains "number" or is "both", for the cursor line.
-		CursorLineNr = { bg = c.cursor_line, underline = true },
+		CursorLineNr = { fg = c.fg_1, bg = c.cursor_line },
 		-- Like FoldColumn when 'cursorline' is set for the cursor line.
 		CursorLineFold = {},
 		-- Like SignColumn when 'cursorline' is set for the cursor line.
