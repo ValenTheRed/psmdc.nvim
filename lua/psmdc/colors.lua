@@ -77,7 +77,7 @@ M.dark = {
 
 	comments = hsluv { 256, 0, 60 },
 	selection = hsluv { 285, 28, 22 },
-	cursor_line = hsluv { 305, 55, 3 },
+	cursor_line = hsluv { 305, 55, 8 },
 	surface_lighter  = hsluv { 265.9, 3.6, 23.9 },
 	surface = "#27272b",
 	surfacefg = hsluv { 256, 0, 78 },
