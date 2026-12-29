@@ -378,8 +378,9 @@ local function set_groups(c)
 		WinSeparator = {},
 		-- Line used for closed folds.
 		Folded = {
-			bg = utils.blend(c.delimiter, c.bg, 0.2),
-			bold = true,
+			fg = c.fg_1,
+			bg = utils.blend(c.func, c.bg, 0.15),
+			italic = true,
 		},
 		-- 'foldcolumn'
 		FoldColumn = { link = "LineNr" },
